@@ -1,9 +1,22 @@
 Development Goals
 =================
 
+.. note:: This page could be outdated. Look at the page history to see when it was last updated.
+
 - Some form of multi-threading for "borg create" and perhaps other commands
   
   Initial work was done here in the experimental branch, which looked overall promising,
   and some other ideas have been brought up.
 
-- Using some sort of "session keys" for encryption
+- Using some sort of "session keys" for encryption. This is mainly motivated by three-ish
+  reasons:
+
+  1. With a global AES + MAC key one has to track the counter values perfectly to avoid
+     leaking XORed plaintexts. This means extra synchronization and complexity between
+     clients (and in a multi-threaded environment, between threads).
+  2. Using separate "session keys" in multiple threads makes multi-threading easier
+  3. Data encrypted using "session keys" could be more easily moved between repositories,
+     which would allow efficient replication. This is not possible with a global CTR, since
+     it may never repeat
+
+- Possibly: Some form of replication (between "similar" repositories, for some definition of "similar").
