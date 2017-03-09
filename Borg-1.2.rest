@@ -1,7 +1,9 @@
 Development Goals
 =================
 
-.. note:: This page could be outdated. Look at the page history to see when it was last updated.
+.. note::
+
+  This page could be outdated. Look at the page history to see when it was last updated.
 
 - Some form of multi-threading for "borg create" and perhaps other commands
   
