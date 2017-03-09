@@ -18,5 +18,7 @@ Development Goals
   3. Data encrypted using "session keys" could be more easily moved between repositories,
      which would allow efficient replication. This is not possible with a global CTR, since
      it may never repeat
+  4. Using "session keys" could allow to freely choose from a set of encryption algorithms -
+     one algorithm is not the best for all machines.
 
 - Possibly: Some form of replication (between "similar" repositories, for some definition of "similar").
