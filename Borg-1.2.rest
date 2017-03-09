@@ -8,7 +8,7 @@ Development Goals
   Initial work was done here in the experimental branch, which looked overall promising,
   and some other ideas have been brought up.
 
-- Using some sort of "session keys" for encryption. This is mainly motivated by three-ish
+- Using some sort of "session keys" for encryption. This is mainly motivated by four-ish
   reasons:
 
   1. With a global AES + MAC key one has to track the counter values perfectly to avoid
