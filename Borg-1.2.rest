@@ -1,0 +1,9 @@
+Development Goals
+=================
+
+- Some form of multi-threading for "borg create" and perhaps other commands
+  
+  Initial work was done here in the experimental branch, which looked overall promising,
+  and some other ideas have been brought up.
+
+- Using some sort of "session keys" for encryption
