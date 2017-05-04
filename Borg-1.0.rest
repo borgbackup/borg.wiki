@@ -1,0 +1,11 @@
+**Note:** This page could be outdated. Look at the page history to see when it was last updated.
+
+:Status: stable
+:Time frame: Initial release on 2016-03-05. Maintenance releases since then.
+
+Development Goals
+=================
+
+1.0 was a stability milestone, i.e. it established that all 1.x releases have to
+be backwards-compatible in numerous ways (file formats, crypto, command line interface, servers)
+for reasonable standards.
