@@ -1,0 +1,6 @@
+What is the meaning of the labels assigned to issues?
+=====================================================
+
+:invalid: invalid perhaps sounds a bit negative, but really just means that it's neither a bug nor a feature/change request. E.g. a question that is already documented might be labelled invalid. This makes finding issues using the search faster (since one rarely searches for this kind of issue).
+:wontfix: No time table or plans to implement. Does not mean that something is rejected for eternity, since arguments pro/contra something can change with time and context.
+:backport/XYZ: See http://borgbackup.readthedocs.io/en/latest/development.html#branching-model
