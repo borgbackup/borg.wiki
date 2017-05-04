@@ -1,0 +1,9 @@
+**Note:** This page could be outdated. Look at the page history to see when it was last updated.
+
+:Status: ongoing, beta
+:Time frame: Mar 2016 – ongoing
+
+Development Goals
+=================
+
+Borg 1.1 has had no specific goals.
