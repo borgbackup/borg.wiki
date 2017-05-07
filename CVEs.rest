@@ -1,4 +1,4 @@
-This page is an overview of the CVEs assigned to borg (and attic). All of these are in the changelogs as well.
+This page is an overview of the CVEs assigned to borg (and attic). All of these are in the changelogs as well. This page is purely informational and might be out of date. Always consult security trackers and the latest changelogs for the latest information.
 
 CVE-2016-10099
 --------------
