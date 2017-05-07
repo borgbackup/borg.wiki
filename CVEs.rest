@@ -5,7 +5,7 @@ CVE-2016-10099
 
 :Vulnerable: All versions prior to 1.0.9
 :Fixed in: 1.0.9, 1.1.0b3
-:Important Notice: https://borgbackup.readthedocs.io/en/stable/changes.html#tam-vuln
+:Important Note: https://borgbackup.readthedocs.io/en/stable/changes.html#tam-vuln
 :Mitre: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-10099
 :Description: A flaw in the cryptographic protocol used to authenticate the manifest (list of archives), potentially allowing an attacker to spoof the list of archives. 
 
@@ -14,7 +14,7 @@ CVE-2016-10100
 
 :Vulnerable: All versions prior to 1.0.9
 :Fixed in: 1.0.9, 1.1.0b3
-:Important Notice: n/a
+:Important Note: n/a
 :Mitre: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-10100
 :Description: borg check: When rebuilding the manifest (which should only be needed very rarely) duplicate archive names would be handled on a “first come first serve” basis, allowing an attacker to apparently replace archives.
 
@@ -23,6 +23,6 @@ CVE-2015-4082
 
 :Vulnerable: No Borg releases were affected.
 :Fixed in: Borg
-:Important Notice: n/a
+:Important Note: n/a
 :Mitre: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-4082
 :Description: An attacker with write access to a backup store can cause future backups to be uploaded without encryption.
