@@ -25,5 +25,4 @@ CVE-2015-4082
 :Fixed in: Borg
 :Important Notice: n/a
 :Mitre: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-4082
-:Description: An attacker with write access to a backup store can cause future backups to
-be uploaded without encryption.
+:Description: An attacker with write access to a backup store can cause future backups to be uploaded without encryption.
