@@ -7,3 +7,4 @@ Most (bug, security, documentation, ...) are probably self-explanatory, but some
 :wontfix: No time table or plans to implement. Does not mean that something is rejected for eternity, since arguments pro/contra something can change with time and context.
 :duplicate: Contains the same topic as another issue. Sometimes the older of two issues that cover the same thing is labelled the duplicate. This usually happens if the newer one contains more/better information or if the old issue was split up.
 :backport/XYZ: See http://borgbackup.readthedocs.io/en/latest/development.html#branching-model
+:stale: is mostly used for pull requests where for one reason or another nothing is happening any more.
