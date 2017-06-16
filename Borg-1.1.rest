@@ -30,7 +30,7 @@ Major new features in the 1.1 release series are:
   the x86 SHA extensions are available (e.g. AMD Ryzen).
 - Repository indices and the Borg cache now use checksums to detect bitrot and other corruption.
 - A documented JSON API has been added to the most vital commands (borg list, borg info and borg create).
-- Structured JSON logging is available in all commands.
+- Structured JSON logging is available for all commands.
 
 Quality of life improvements:
 
