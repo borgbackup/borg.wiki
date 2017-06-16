@@ -6,11 +6,6 @@
 Development Goals
 =================
 
-- Some form of multi-threading for "borg create" and perhaps other commands
-  
-  Initial work was done here in the experimental branch, which looked overall promising,
-  and some other ideas have been brought up.
-
 - Using some sort of "session keys" for encryption. This is mainly motivated by four-ish
   reasons:
 
@@ -25,6 +20,11 @@ Development Goals
      one algorithm is not the best for all machines.
 
 - Possibly: Some form of replication (between "similar" repositories, for some definition of "similar").
+
+- Some form of multi-threading for "borg create" and perhaps other commands
+  
+  Initial work was done here in the experimental branch, which looked overall promising,
+  and some other ideas have been brought up.
 
 Roadmap
 =======
