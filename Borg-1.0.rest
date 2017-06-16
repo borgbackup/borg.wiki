@@ -9,3 +9,28 @@ Development Goals
 1.0 was a stability milestone, i.e. it established that all 1.x releases have to
 be backwards-compatible in numerous ways (file formats, crypto, command line interface, servers)
 for reasonable standards.
+
+Release history
+===============
+
+================= ==========
+Borg 1.0.10       2017-02-13
+Borg 1.0.10rc1    2017-01-29
+Borg 1.0.9        2016-12-20
+Borg 1.0.9rc1     2016-11-27
+Borg 1.0.8        2016-10-29
+Borg 1.0.8rc1     2016-10-17
+Borg 1.0.7        2016-08-19
+Borg 1.0.7rc2     2016-08-13
+Borg 1.0.7rc1     2016-08-05
+Borg 1.0.6        2016-07-12
+Borg 1.0.6rc1     2016-07-10
+Borg 1.0.5        2016-07-07
+Borg 1.0.4        2016-07-07
+Borg 1.0.3        2016-05-20
+Borg 1.0.2        2016-04-16
+Borg 1.0.1        2016-04-08
+Borg 1.0.0        2016-03-05
+Borg 1.0.0rc2     2016-02-28
+Borg 1.0.0rc1     2016-02-07
+================= ==========
