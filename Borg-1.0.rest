@@ -13,6 +13,8 @@ for reasonable standards.
 Release history
 ===============
 
+The current 1.0-maint branch is release-blocked until some features like manifest feature flags appeared at least in a 1.1 beta/RC. So far this has not been an issue due to the low number and impact of bugs reported against the latest release (1.0.10 at the time of this writing).
+
 ================= ==========
 Borg 1.0.10       2017-02-13
 Borg 1.0.10rc1    2017-01-29
