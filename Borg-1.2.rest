@@ -30,7 +30,4 @@ Development Goals
 Roadmap
 =======
 
-First implement multi-threading. When it appears suitably stable, a first beta release shall be made,
-and bugs that may creep up there should be fixed. When a baseline of confidence is established into MT,
-continue development with the encryption feature set. When that is stable, the next beta release shall
-be made. After that further major features can be considered, e.g. replication.
+First crypto, then multi-threading.
