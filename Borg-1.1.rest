@@ -7,3 +7,51 @@ Development Goals
 =================
 
 Borg 1.1 has had no specific goals.
+
+DRAFT Release announcement / change summary
+===========================================
+
+<intro>
+
+Major new features in the 1.1 release series are:
+
+- borg recreate: remove files from existing archives and re-chunk or re-compress them.
+  This finally allows deduplication between legacy Attic / Borg 0.xx archives and Borg 1.x archives.
+  This is an experimental feature.
+- borg diff: show differences between archives
+- borg mount: show all versions of a file with the "versions view"
+- borg list: more formatting options, including generation of hashes and per-file chunk statistics
+- borg create: automatic compression mode (-C auto,zlib/lz4/...), faster handling of many files,
+  experimental support for inclusion patterns (--patterns, --patterns-from).
+- options that imply output (--show-rc, --show-version, --list, --stats, --progress) don't need -v/--info to have that output displayed any more
+- borg check is silent by default (finally!)
+- archive comments
+- BLAKE2b256-based encryption modes, and "authenticated" modes that provide data integrity without encryption.
+- A documented JSON API has been added to the most vital commands
+- Automatic removal of stale locks, which should make "borg break-lock" essentially superfluous.
+  This is enabled by default, see BORG_HOSTNAME_IS_UNIQUE.
+- Answers to prompts like "Accessing previously unknown repository" are now saved immediately.
+- Repository indices and the Borg cache now use checksums to detect bitrot and other corruption.
+- Cache synchronization and "borg info" are now faster
+- The cache used for remote cache syncs and mounting remote repositories does not grow indefinitely any more,
+  but adapts to the available space. Good riddance, TMP=/var/tmp!
+
+Compatibility notes for upgrading to 1.1 from 1.0:
+
+- Borg 1.1 uses some new data structures which are backwards-compatible with Borg 1.0.4 and newer.
+  **No explicit "borg upgrade" is required**.
+- Borg 1.0 can't make use of Borg 1.1's "compact cache" and will silently ignore it
+- The default compression has been changed from "none" to "lz4"
+- borg init: -e/--encryption is now a mandatory option with no default value any more
+- "borg migrate-to-repokey" has been renamed to "borg key migrate-to-repokey" with no deprecation notice,
+  since it is rarely and only manually used.
+- "borg change-passphrase" is deprecated, use "borg key change-passphrase" instead.
+  "borg change-passphrase" will be removed in Borg 1.2.
+- borg create: the --exclude-if-present option now supports tagging a folder with any file system
+  object type (file, folder, etc), instead of expecting only files as tags
+- borg create: --keep-tag-files option has been deprecated in favor of the new --keep-exclude-tags.
+  --keep-tag-files will be removed in Borg 1.2.
+- borg init: running "borg init" via a "borg serve --append-only" server will *not* create
+  an append-only repository any more. Use "borg init --append-only" to initialize an append-only repository.
+- Repositories in the "repokey" and "repokey-blake2" modes with an empty passphrase are now treated as
+  unencrypted repositories for security checks (e.g. BORG_UNKNOWN_UNENCRYPTED_REPO_ACCESS_IS_OK).
