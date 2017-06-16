@@ -67,3 +67,15 @@ Deprecated options and commands in Borg 1.1, which will be removed in Borg 1.2:
   "borg change-passphrase" will be removed in Borg 1.2.
 - borg create: the --keep-tag-files option has been deprecated in favour of the new --keep-exclude-tags option.
   Both options have the same effect. --keep-tag-files will be removed in Borg 1.2.
+
+Release history
+===============
+
+================= ==========
+Borg 1.1.0b6      TBA
+Borg 1.1.0b5      2017-04-30
+Borg 1.1.0b4      2017-03-27
+Borg 1.1.0b3      2017-01-15
+Borg 1.1.0b2      2016-10-01
+Borg 1.1.0b1      2016-08-28
+================= ==========
