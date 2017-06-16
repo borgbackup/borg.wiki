@@ -20,6 +20,7 @@ Development Goals
      one algorithm is not the best for all machines.
 
 - Possibly: Some form of replication (between "similar" repositories, for some definition of "similar").
+  The session key design must consider this.
 
 - Some form of multi-threading for "borg create" and perhaps other commands
   
