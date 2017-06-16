@@ -23,22 +23,25 @@ Major new features in the 1.1 release series are:
 - borg list: more formatting options, including generation of hashes and per-file chunk statistics
 - borg create: automatic compression mode (-C auto,zlib/lz4/...), faster handling of many files,
   experimental support for inclusion patterns (--patterns, --patterns-from).
-- options that imply output (--show-rc, --show-version, --list, --stats, --progress) don't need -v/--info to have that output displayed any more
-- borg check is silent by default (finally!)
 - Archive comments
 - BLAKE2b256-based encryption modes, and "authenticated" modes that provide data integrity without encryption.
   These provide better performance than the existing SHA-256-based modes on most hardware, except where
   the x86 SHA extensions are available (e.g. AMD Ryzen).
+- Repository indices and the Borg cache now use checksums to detect bitrot and other corruption.
+- A documented JSON API has been added to the most vital commands (borg list, borg info and borg create).
+- Structured JSON logging is available in all commands.
+
+Quality of life improvements:
+
+- options that imply output (--show-rc, --show-version, --list, --stats, --progress) don't need -v/--info to have that output displayed any more
+- borg check is silent by default (finally!)
 - Automatic removal of stale locks, which should make "borg break-lock" essentially superfluous.
   This is enabled by default, see BORG_HOSTNAME_IS_UNIQUE.
 - Answers to prompts like "Accessing previously unknown repository" are now saved immediately.
-- Repository indices and the Borg cache now use checksums to detect bitrot and other corruption.
 - Cache synchronization and "borg info" are now faster
 - The cache used for remote cache syncs and mounting remote repositories does not grow indefinitely any more,
   but adapts to the available space. Good riddance, TMP=/var/tmp!
 - BORG_PASSCOMMAND makes using key rings and hardware keys much easier
-- A documented JSON API has been added to the most vital commands (borg list, borg info and borg create).
-- Structured JSON logging is available in all commands.
 
 Compatibility notes for upgrading to Borg 1.1 from Borg 1.0:
 
