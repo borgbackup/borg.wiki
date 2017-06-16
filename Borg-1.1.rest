@@ -47,8 +47,8 @@ Quality of life improvements:
 
 Compatibility notes for upgrading from Borg 1.0 to Borg 1.1:
 
+- **No explicit "borg upgrade" is required**.
 - Borg 1.1 uses some new data structures which are backwards-compatible with Borg 1.0.4 and newer.
-  **No explicit "borg upgrade" is required**.
 - Borg 1.0 can't make use of Borg 1.1's "compact cache" and will silently ignore it.
 - The default compression has been changed from "none" to "lz4".
 - borg init: -e/--encryption is now a mandatory option with no default value.
