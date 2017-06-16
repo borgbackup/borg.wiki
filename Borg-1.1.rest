@@ -45,15 +45,18 @@ Compatibility notes for upgrading to 1.1 from 1.0:
 - Borg 1.0 can't make use of Borg 1.1's "compact cache" and will silently ignore it
 - The default compression has been changed from "none" to "lz4"
 - borg init: -e/--encryption is now a mandatory option with no default value any more
-- "borg migrate-to-repokey" has been renamed to "borg key migrate-to-repokey" with no deprecation notice,
-  since it is rarely and only manually used.
-- "borg change-passphrase" is deprecated, use "borg key change-passphrase" instead.
-  "borg change-passphrase" will be removed in Borg 1.2.
 - borg create: the --exclude-if-present option now supports tagging a folder with any file system
   object type (file, folder, etc), instead of expecting only files as tags
-- borg create: --keep-tag-files option has been deprecated in favor of the new --keep-exclude-tags.
-  --keep-tag-files will be removed in Borg 1.2.
 - borg init: running "borg init" via a "borg serve --append-only" server will *not* create
   an append-only repository any more. Use "borg init --append-only" to initialize an append-only repository.
 - Repositories in the "repokey" and "repokey-blake2" modes with an empty passphrase are now treated as
   unencrypted repositories for security checks (e.g. BORG_UNKNOWN_UNENCRYPTED_REPO_ACCESS_IS_OK).
+- "borg migrate-to-repokey" has been renamed to "borg key migrate-to-repokey" with no deprecation notice,
+  since it is rarely and only manually used.
+
+Deprecated options and commands in 1.1, which will be removed in 1.2:
+
+- "borg change-passphrase" is deprecated, use "borg key change-passphrase" instead.
+  "borg change-passphrase" will be removed in Borg 1.2.
+- borg create: the --keep-tag-files option has been deprecated in favour of the new --keep-exclude-tags.
+  --keep-tag-files will be removed in Borg 1.2.
