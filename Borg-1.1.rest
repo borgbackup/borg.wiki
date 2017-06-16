@@ -11,7 +11,22 @@ Borg 1.1 has had no specific goals.
 DRAFT Release announcement / change summary
 ===========================================
 
-<intro>
+This marks the first stable release in the Borg 1.1 series. Many improvements and new features
+were incorporated into Borg 1.1 since the 1.0 release of Borg in early 2016.
+
+More than sixty people contributed code to this release — see Contributors_ on this page —
+and 2016-2017 has been a fantastic time for the Borg project.
+
+Since Borg 1.1 is now stable, it will only receive fixes and minor additions,
+no larger new features. Principal development continues in the
+`Borg 1.2 <https://github.com/borgbackup/borg/wiki/Borg-1.2>`_ series.
+
+Changelog summary
+-----------------
+
+This is only a summary of the changes between 1.0 and 1.1.
+Check the `full changelog <https://borgbackup.readthedocs.io/en/stable/changelog.html>`_
+to see all changes.
 
 Major new features in the 1.1 release series are:
 
@@ -67,6 +82,11 @@ Deprecated options and commands in Borg 1.1, which will be removed in Borg 1.2:
   "borg change-passphrase" will be removed in Borg 1.2.
 - borg create: the --keep-tag-files option has been deprecated in favour of the new --keep-exclude-tags option.
   Both options have the same effect. --keep-tag-files will be removed in Borg 1.2.
+
+Contributors
+------------
+
+Preliminary lists gathered by @enkore, see borgbackup.gh.io repo branch announce-1.1
 
 Release history
 ===============
