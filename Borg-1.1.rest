@@ -60,5 +60,5 @@ Deprecated options and commands in Borg 1.1, which will be removed in Borg 1.2:
 
 - "borg change-passphrase" is deprecated, use "borg key change-passphrase" instead.
   "borg change-passphrase" will be removed in Borg 1.2.
-- borg create: the --keep-tag-files option has been deprecated in favour of the new --keep-exclude-tags.
-  --keep-tag-files will be removed in Borg 1.2.
+- borg create: the --keep-tag-files option has been deprecated in favour of the new --keep-exclude-tags option.
+  Both options have the same effect. --keep-tag-files will be removed in Borg 1.2.
