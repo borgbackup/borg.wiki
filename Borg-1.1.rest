@@ -45,7 +45,7 @@ Quality of life improvements:
   but adapts to the available space. Good riddance, TMP=/var/tmp!
 - BORG_PASSCOMMAND makes using key rings and hardware keys much easier.
 
-Compatibility notes for upgrading to Borg 1.1 from Borg 1.0:
+Compatibility notes for upgrading from Borg 1.0 to Borg 1.1:
 
 - Borg 1.1 uses some new data structures which are backwards-compatible with Borg 1.0.4 and newer.
   **No explicit "borg upgrade" is required**.
