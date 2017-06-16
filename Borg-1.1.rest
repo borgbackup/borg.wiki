@@ -27,7 +27,8 @@ Major new features in the 1.1 release series are:
 - borg check is silent by default (finally!)
 - archive comments
 - BLAKE2b256-based encryption modes, and "authenticated" modes that provide data integrity without encryption.
-- A documented JSON API has been added to the most vital commands
+- A documented JSON API has been added to the most vital commands (borg list, borg info and borg create).
+- Structured JSON logging is available in all commands.
 - Automatic removal of stale locks, which should make "borg break-lock" essentially superfluous.
   This is enabled by default, see BORG_HOSTNAME_IS_UNIQUE.
 - Answers to prompts like "Accessing previously unknown repository" are now saved immediately.
