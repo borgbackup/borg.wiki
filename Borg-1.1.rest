@@ -47,17 +47,17 @@ Quality of life improvements:
 
 Compatibility notes for upgrading from Borg 1.0 to Borg 1.1:
 
-- **No explicit "borg upgrade" is required**.
+- **No explicit "borg upgrade" is required.**
 - Borg 1.1 uses some new data structures which are backwards-compatible with Borg 1.0.4 and newer.
 - Borg 1.0 can't make use of Borg 1.1's "compact cache" and will silently ignore it.
 - The default compression has been changed from "none" to "lz4".
+- Repositories in the "repokey" and "repokey-blake2" modes with an empty passphrase are now treated as
+  unencrypted repositories for security checks (e.g. BORG_UNKNOWN_UNENCRYPTED_REPO_ACCESS_IS_OK).
 - borg init: -e/--encryption is now a mandatory option with no default value.
 - borg create: the --exclude-if-present option now supports tagging a folder with any file system
   object type (file, folder, etc.), instead of accepting only files as tags.
 - borg init: running "borg init" via a "borg serve --append-only" server will *not* create
   an append-only repository any more. Use "borg init --append-only" to initialize an append-only repository.
-- Repositories in the "repokey" and "repokey-blake2" modes with an empty passphrase are now treated as
-  unencrypted repositories for security checks (e.g. BORG_UNKNOWN_UNENCRYPTED_REPO_ACCESS_IS_OK).
 - "borg migrate-to-repokey" has been renamed to "borg key migrate-to-repokey" with no deprecation notice,
   since it is rarely and only manually used.
 
