@@ -25,8 +25,10 @@ Major new features in the 1.1 release series are:
   experimental support for inclusion patterns (--patterns, --patterns-from).
 - options that imply output (--show-rc, --show-version, --list, --stats, --progress) don't need -v/--info to have that output displayed any more
 - borg check is silent by default (finally!)
-- archive comments
+- Archive comments
 - BLAKE2b256-based encryption modes, and "authenticated" modes that provide data integrity without encryption.
+  These provide better performance than the existing SHA-256-based modes on most hardware, except where
+  the x86 SHA extensions are available (e.g. AMD Ryzen).
 - Automatic removal of stale locks, which should make "borg break-lock" essentially superfluous.
   This is enabled by default, see BORG_HOSTNAME_IS_UNIQUE.
 - Answers to prompts like "Accessing previously unknown repository" are now saved immediately.
@@ -38,7 +40,7 @@ Major new features in the 1.1 release series are:
 - A documented JSON API has been added to the most vital commands (borg list, borg info and borg create).
 - Structured JSON logging is available in all commands.
 
-Compatibility notes for upgrading to 1.1 from 1.0:
+Compatibility notes for upgrading to Borg 1.1 from Borg 1.0:
 
 - Borg 1.1 uses some new data structures which are backwards-compatible with Borg 1.0.4 and newer.
   **No explicit "borg upgrade" is required**.
@@ -54,7 +56,7 @@ Compatibility notes for upgrading to 1.1 from 1.0:
 - "borg migrate-to-repokey" has been renamed to "borg key migrate-to-repokey" with no deprecation notice,
   since it is rarely and only manually used.
 
-Deprecated options and commands in 1.1, which will be removed in 1.2:
+Deprecated options and commands in Borg 1.1, which will be removed in Borg 1.2:
 
 - "borg change-passphrase" is deprecated, use "borg key change-passphrase" instead.
   "borg change-passphrase" will be removed in Borg 1.2.
