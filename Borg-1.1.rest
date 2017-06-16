@@ -18,11 +18,12 @@ Major new features in the 1.1 release series are:
 - borg recreate: remove files from existing archives and re-chunk or re-compress them.
   This finally allows deduplication between legacy Attic / Borg 0.xx archives and Borg 1.x archives.
   This is an experimental feature.
-- borg diff: show differences between archives
-- borg mount: show all versions of a file with the "versions view"
-- borg list: more formatting options, including generation of hashes and per-file chunk statistics
+- borg diff: show differences between two archives.
+- borg mount: show all versions of a file with the "versions view".
+- borg list: more formatting options, including generation of hashes and per-file chunk statistics.
 - borg create: automatic compression mode (-C auto,zlib/lz4/...), faster handling of many files,
   experimental support for inclusion patterns (--patterns, --patterns-from).
+- borg export-tar: streaming export of GNU tar compatible archives.
 - Archive comments
 - BLAKE2b256-based encryption modes, and "authenticated" modes that provide data integrity without encryption.
   These provide better performance than the existing SHA-256-based modes on most hardware, except where
@@ -33,26 +34,26 @@ Major new features in the 1.1 release series are:
 
 Quality of life improvements:
 
-- options that imply output (--show-rc, --show-version, --list, --stats, --progress) don't need -v/--info to have that output displayed any more
-- borg check is silent by default (finally!)
+- options that imply output (--show-rc, --show-version, --list, --stats, --progress) don't need -v/--info to have that output displayed any more.
+- borg check is silent by default (finally!).
 - Automatic removal of stale locks, which should make "borg break-lock" essentially superfluous.
   This is enabled by default, see BORG_HOSTNAME_IS_UNIQUE.
 - Answers to prompts like "Accessing previously unknown repository" are now saved immediately.
-- Cache synchronization and "borg info" are now faster
+- Cache synchronization and "borg info" are now faster.
 - Reduced space usage of chunks.archive.d in the cache by 30-40 %. Existing caches are migrated during a cache sync.
 - The cache used for remote cache syncs and mounting remote repositories does not grow indefinitely any more,
   but adapts to the available space. Good riddance, TMP=/var/tmp!
-- BORG_PASSCOMMAND makes using key rings and hardware keys much easier
+- BORG_PASSCOMMAND makes using key rings and hardware keys much easier.
 
 Compatibility notes for upgrading to Borg 1.1 from Borg 1.0:
 
 - Borg 1.1 uses some new data structures which are backwards-compatible with Borg 1.0.4 and newer.
   **No explicit "borg upgrade" is required**.
-- Borg 1.0 can't make use of Borg 1.1's "compact cache" and will silently ignore it
-- The default compression has been changed from "none" to "lz4"
-- borg init: -e/--encryption is now a mandatory option with no default value
+- Borg 1.0 can't make use of Borg 1.1's "compact cache" and will silently ignore it.
+- The default compression has been changed from "none" to "lz4".
+- borg init: -e/--encryption is now a mandatory option with no default value.
 - borg create: the --exclude-if-present option now supports tagging a folder with any file system
-  object type (file, folder, etc), instead of expecting only files as tags
+  object type (file, folder, etc.), instead of accepting only files as tags.
 - borg init: running "borg init" via a "borg serve --append-only" server will *not* create
   an append-only repository any more. Use "borg init --append-only" to initialize an append-only repository.
 - Repositories in the "repokey" and "repokey-blake2" modes with an empty passphrase are now treated as
