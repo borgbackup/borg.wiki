@@ -101,7 +101,7 @@ Borg 1.1.0        TBA
 Borg 1.1.0rc2     if needed
 Borg 1.1.0rc1     TBA
 Borg 1.1.0b7      if needed
-Borg 1.1.0b6      TBA
+Borg 1.1.0b6      2017-06-18
 Borg 1.1.0b5      2017-04-30
 Borg 1.1.0b4      2017-03-27
 Borg 1.1.0b3      2017-01-15
