@@ -8,6 +8,15 @@ Development Goals
 
 Borg 1.1 has had no specific goals.
 
+DRAFT 1.1.0rc1 changelog
+========================
+
+Compatibility notes:
+
+Fixes:
+
+Other changes:
+
 DRAFT Release announcement / change summary
 ===========================================
 
