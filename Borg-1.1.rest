@@ -13,6 +13,8 @@ DRAFT 1.1.0rc1 changelog
 
 Compatibility notes:
 
+- borg delete: the short form of --cache-only (-c) has been removed.
+
 Fixes:
 
 Other changes:
@@ -87,6 +89,7 @@ Compatibility notes for upgrading from Borg 1.0 to Borg 1.1:
 - borg create: the --exclude-if-present option now supports tagging a folder with any file system
   object type (file, folder, etc.), instead of accepting only files as tags.
 - borg upgrade: the short form of --inplace (-i) has been removed.
+- borg delete: the short form of --cache-only (-c) has been removed.
 - "borg migrate-to-repokey" has been renamed to "borg key migrate-to-repokey" with no deprecation notice,
   since it is rarely and only manually used.
 
