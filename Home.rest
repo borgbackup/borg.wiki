@@ -10,3 +10,10 @@ Attic           600 commits
 1.0-maint       2927 commits (2017-06-27)
 1.1.0b6         4308 commits
 =============== ============
+
+A quick contributors statistic:
+
+===== ====
+Attic 13
+Borg  100+
+===== ====
