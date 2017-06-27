@@ -1,0 +1,12 @@
+Welcome to the Borg wiki! This wiki does not contain any Borg docs,
+it exists for release planning and information on project management,
+as well as drafting things like changelogs.
+
+A quick commit statistic:
+
+=============== ============
+Attic           600 commits
+1.0.0           2000 commits
+1.0-maint       2927 commits (2017-06-27)
+1.1.0b6         4308 commits
+=============== ============
