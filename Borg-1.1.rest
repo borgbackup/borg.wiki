@@ -36,7 +36,7 @@ Changelog summary
 -----------------
 
 This is only a summary of the changes between 1.0 and 1.1.
-Check the `full changelog <https://borgbackup.readthedocs.io/en/stable/changelog.html>`_
+Check the `full changelog <https://borgbackup.readthedocs.io/en/stable/changes.html>`_
 to see all changes.
 
 Major new features in the 1.1 release series are:
