@@ -45,7 +45,7 @@ Major new features in the 1.1 release series are:
   This finally allows deduplication between legacy Attic / Borg 0.xx archives and Borg 1.x archives.
   This is an experimental feature.
 - borg diff: show differences between two archives.
-- borg mount: show all versions of a file with the "versions view".
+- borg mount: show all recorded versions of files with the "versions view".
 - borg list: more formatting options, including generation of hashes and per-file chunk statistics.
 - borg create: automatic compression mode (-C auto,zlib/lz4/...), faster handling of many files,
   experimental support for inclusion patterns (--patterns, --patterns-from).
@@ -57,6 +57,8 @@ Major new features in the 1.1 release series are:
 - Repository indices and the Borg cache now use checksums to detect bitrot and other corruption.
 - A documented JSON API has been added to the most vital commands (borg list, borg info and borg create).
 - Structured JSON logging is available for all commands.
+- ``--prefix`` has been supplemented with ``--glob-archives`` (``-a``), ``--sort-by``, ``--last`` and ``--first`` options.
+  These can be used for ``borg list``, ``borg info``, ``borg mount``, ``borg check``, ``borg delete`` and ``borg prune``.
 
 Quality of life improvements:
 
@@ -70,6 +72,17 @@ Quality of life improvements:
 - The cache used for remote cache syncs and mounting remote repositories does not grow indefinitely any more,
   but adapts to the available space. Good riddance, TMP=/var/tmp!
 - BORG_PASSCOMMAND makes using key rings and hardware keys much easier.
+
+Documentation improvements:
+
+- The online command reference has been significantly revamped:
+  better presentation of options, commands are now separate pages
+  (improves search, and old links still work), many formatting improvements,
+  revised examples, a new theme, ...
+- New deployment guides
+- The internals docs saw many corrections and extensions.
+- man pages are now provided in source releases.
+- ``--help`` uses ANSI sequence on terminals for basic markup
 
 Compatibility notes for upgrading from Borg 1.0 to Borg 1.1:
 
