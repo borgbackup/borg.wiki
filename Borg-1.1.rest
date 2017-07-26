@@ -120,6 +120,8 @@ Preliminary lists (code + bountysource) gathered by @enkore, see borgbackup.gh.i
 
 Repo history 2017-06-20 .. 2017-07-07 checked whether we need to add new stuff here by @ThomasWaldmann. No, we don't.
 
+Repo history 2017-06-16 .. 2017-07-26 checked whether we need to add new stuff here by @enkore. No, we don't.
+
 Release history
 ===============
 
