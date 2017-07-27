@@ -7,7 +7,7 @@ A quick commit statistic:
 =============== ============
 Attic           600 commits
 1.0.0           2000 commits
-1.0-maint       2927 commits (2017-06-27)
+1.0.11          2983 commits
 1.1.0rc1        4478 commits
 =============== ============
 
