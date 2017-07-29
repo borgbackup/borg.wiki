@@ -1,7 +1,7 @@
 **Note:** This page could be outdated. Look at the page history to see when it was last updated.
 
-:Status: ongoing, beta
-:Time frame: Mar 2016 – ongoing
+:Status: ongoing, release candidate
+:Time frame: Mar 2016 – Aug 2017
 
 Development Goals
 =================
