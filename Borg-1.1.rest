@@ -8,19 +8,10 @@ Development Goals
 
 Borg 1.1 has had no specific goals.
 
-DRAFT 1.1.0rc1 changelog
-========================
-
-Compatibility notes:
-
-- borg delete: the short form of --cache-only (-c) has been removed.
-
-Fixes:
-
-Other changes:
-
 DRAFT Release announcement / change summary
 ===========================================
+
+(for www.borgbackup.org)
 
 This marks the first stable release in the Borg 1.1 series. Many improvements and new features
 were incorporated into Borg 1.1 since the 1.0 release of Borg in early 2016.
