@@ -55,6 +55,7 @@ Quality of life improvements:
 
 - options that imply output (--show-rc, --show-version, --list, --stats, --progress) don't need -v/--info to have that output displayed any more.
 - borg check is silent by default (finally!).
+- borg delete can delete multiple archives by giving their names.
 - Automatic removal of stale locks, which should make "borg break-lock" essentially superfluous.
   This is enabled by default, see BORG_HOSTNAME_IS_UNIQUE.
 - Answers to prompts like "Accessing previously unknown repository" are now saved immediately.
@@ -74,6 +75,7 @@ Documentation improvements:
 - The internals docs saw many corrections and extensions.
 - man pages are now provided in source releases.
 - ``--help`` uses ANSI sequence on terminals for basic markup
+- New asciinema screencasts.
 
 Compatibility notes for upgrading from Borg 1.0 to Borg 1.1:
 
@@ -113,11 +115,15 @@ Repo history 2017-06-20 .. 2017-07-07 checked whether we need to add new stuff h
 
 Repo history 2017-06-16 .. 2017-07-26 checked whether we need to add new stuff here by @enkore. No, we don't.
 
+Repo history 2017-07-26 .. 2017-09-29 checked whether we need to add new stuff here by @ThomasWaldmannn.
+
+
 Release history
 ===============
 
 ================= ==========
 Borg 1.1.0        TBA
+Borg 1.1.0rc4     TBA
 Borg 1.1.0rc3     2017-09-10
 Borg 1.1.0rc2     2017-08-28
 Borg 1.1.0rc1     2017-07-24
