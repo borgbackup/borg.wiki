@@ -55,6 +55,7 @@ Quality of life improvements:
 
 - options that imply output (--show-rc, --show-version, --list, --stats, --progress) don't need -v/--info to have that output displayed any more.
 - borg check is silent by default (finally!).
+- borg can now checkpoint within (big) files, not only between files.
 - borg delete can delete multiple archives by giving their names.
 - Automatic removal of stale locks, which should make "borg break-lock" essentially superfluous.
   This is enabled by default, see BORG_HOSTNAME_IS_UNIQUE.
