@@ -39,7 +39,7 @@ Major new features in the 1.1 release series are:
 - borg mount: show all recorded versions of files with the "versions view".
 - borg list: more formatting options, including generation of hashes and per-file chunk statistics.
 - borg create: automatic compression mode (-C auto,zlib/lz4/...), faster handling of many files,
-  experimental support for inclusion patterns (--patterns, --patterns-from).
+  experimental support for inclusion patterns (--patterns, --patterns-from), files cache mode control (mtime/ctime)
 - borg export-tar: streaming export of GNU tar compatible archives.
 - Archive comments
 - BLAKE2b256-based encryption modes, and "authenticated" modes that provide data integrity without encryption.
@@ -116,7 +116,7 @@ Repo history 2017-06-20 .. 2017-07-07 checked whether we need to add new stuff h
 
 Repo history 2017-06-16 .. 2017-07-26 checked whether we need to add new stuff here by @enkore. No, we don't.
 
-Repo history 2017-07-26 .. 2017-09-29 checked whether we need to add new stuff here by @ThomasWaldmannn.
+Repo history 2017-07-26 .. 2017-10-07 checked whether we need to add new stuff here by @ThomasWaldmannn.
 
 
 Release history
