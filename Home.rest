@@ -13,6 +13,7 @@ Attic           600 commits
 1.1.14          5580 commits
 1.2.0dev0       4531 commits
 1.2.0a9         5948 commits
+1.2.0b4         6420 commits
 =============== =============
 
 A quick contributors statistic:
