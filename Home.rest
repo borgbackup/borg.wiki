@@ -24,4 +24,5 @@ Pending back or forward ports:
 
 - Pending backports for 1.0-maint: https://github.com/borgbackup/borg/issues?utf8=%E2%9C%93&q=label%3Abackport%2F1.0-maint
 - Pending backports for 1.1-maint: https://github.com/borgbackup/borg/issues?utf8=%E2%9C%93&q=label%3Abackport%2F1.1-maint
+- Pending backports for 1.2-maint: https://github.com/borgbackup/borg/issues?utf8=%E2%9C%93&q=label%3Abackport%2F1.2-maint
 - Pending forward ports for master: https://github.com/borgbackup/borg/issues?utf8=%E2%9C%93&q=label%3Aforwardport%2Fmaster
