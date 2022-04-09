@@ -1,6 +1,6 @@
 **Note:** This page could be outdated. Look at the page history to see when it was last updated.
 
-:Status: planning
+:Status: implementing
 :Time frame: n/a
 
 Development Goals
@@ -18,16 +18,7 @@ Development Goals
      it may never repeat
   4. Using "session keys" could allow to freely choose from a set of encryption algorithms -
      one algorithm is not the best for all machines.
+  5. more modern KDF (argon2 additionally to pbkdf2)
 
 - Possibly: Some form of replication (between "similar" repositories, for some definition of "similar").
   The session key design must consider this.
-
-- Some form of multi-threading for "borg create" and perhaps other commands
-  
-  Initial work was done here in the experimental branch, which looked overall promising,
-  and some other ideas have been brought up.
-
-Roadmap
-=======
-
-First crypto, then multi-threading.
