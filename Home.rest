@@ -9,7 +9,7 @@ Attic           600 commits
 1.0.0           2000 commits
 1.0.13          3135 commits
 1.1.0           4617 commits
-1.1.17          5840 commits
+1.1.18          6085 commits
 1.2.0           6518 commits
 =============== =============
 
@@ -19,9 +19,3 @@ A quick contributors statistic:
 Attic 13
 Borg  100+
 ===== ====
-
-Pending back or forward ports:
-
-- Pending backports for 1.1-maint: https://github.com/borgbackup/borg/issues?utf8=%E2%9C%93&q=label%3Abackport%2F1.1-maint
-- Pending backports for 1.2-maint: https://github.com/borgbackup/borg/issues?utf8=%E2%9C%93&q=label%3Abackport%2F1.2-maint
-- Pending forward ports for master: https://github.com/borgbackup/borg/issues?utf8=%E2%9C%93&q=label%3Aforwardport%2Fmaster
