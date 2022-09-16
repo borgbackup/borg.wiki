@@ -23,4 +23,6 @@ Development Goals
 
 - concept of **related repositories**: using same chunker secret and id-hash key material.
 - borg transfer: enables copying archives from one repo to another **related** repository.
+- better and more symmetric way to deal with hardlinks: hlid
 - clean up the CLI
+- in general: get rid of legacy
