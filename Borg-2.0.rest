@@ -18,7 +18,8 @@ Development Goals
      it may never repeat
   4. Using "session keys" could allow to freely choose from a set of encryption algorithms -
      one algorithm is not the best for all machines.
-  5. more modern KDF: argon2
+- use more modern / faster AEAD ciphers: AES-OCB and chacha20-poly1305
+- use a more modern KDF: argon2
 
 - concept of **related repositories**: using same chunker secret and id-hash key material.
 - borg transfer: enables copying archives from one repo to another **related** repository.
