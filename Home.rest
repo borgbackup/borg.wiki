@@ -18,5 +18,5 @@ A quick contributors statistic:
 
 ===== ====
 Attic 13
-Borg  250+
+Borg  ~300
 ===== ====
