@@ -4,8 +4,7 @@ There were recent news about attacks on content-defined chunking (of borgbackup,
 
 - https://www.daemonology.net/blog/chunking-attacks.pdf
 - Truong, K. T., Merz, S.-P., Scarlata, M., Günther, F., and Paterson, K. G.
-Breaking and fixing content-defined chunking. Unpublished manuscript (submitted), January
-2025.
+Breaking and fixing content-defined chunking. Unpublished manuscript (submitted), January 2025.
 
 The purpose of the chunker secret is to counteract fingerprinting attacks via the sizes of the produced chunks, so that a repo-side attacker can not easily determine which known files you have by looking at the chunk sizes in the repository. So, an attacker potentially being able to determine the chunker secret as described in the paper is bad news.
 
@@ -51,13 +50,11 @@ OTOH, changing the “fixed” chunker is easier:
 
 ### borg 1.2.x and 1.4.x
 
-Considering these are stable release series, there won’t be big changes in there. The risk of breaking something seems higher than the fingerprinting risk.
+Considering these are stable release series, there won’t be big changes in there. The risk of breaking something seems higher than the fingerprinting risk. Small ideas with little risk and little side effects which improve the security are welcome though.
 
 Guess users either can live with the fingerprinting risk or they use the existing “obfuscate” pseudo compressor (some maybe already do, this exists since 1.2.0).
 
 The first paper suggests that using compression improves the security. borg by default uses lz4 (and this is usually faster than none). Guess some non-default algorithm with a non-default level might even add a bit more security.
-
-Small ideas with little risk and little side effects which improve the security are welcome though.
 
 ### borg 2 and potential improvements
 
