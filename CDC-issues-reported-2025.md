@@ -42,14 +42,24 @@ Switching on obfuscation does not have these negative effects, because the chunk
 Changing the buzhash chunker in borg is not easy:
 
 - it’s written in C and some Cython.
+
+  Update 2025-06-04: in master branch, there was a major refactoring of the chunker code and all is in Cython/Python now, including the buzhash chunker.
 - it’s a mix of reading, chunking, buffer management.
+
+  Update 2025-06-04: in master branch, this has been dissected into a `FileFMAPReader`, `FileReader` and `Chunker*` classes that care for the different aspects of sparse/fmap reading with a relatively large read block size, reading arbitrary sized pieces from a buffer and the chunking. All chunkers now work that way.
 - if the chunker generates different chunks than before, that will break deduplication and need a lot of space (for a potentially very long time, until all “old” chunks are deleted).
+
+  Update 2025-06-04: for buzhash, we have a test that makes sure it still cuts the same chunks after that refactoring.
 - there is no easy access from the C code to borg’s python code (e.g. the internal crypto API)
+
+  Update 2025-06-04: the C code was translated to Cython in that refactoring.
 
 OTOH, changing the “fixed” chunker is easier:
 
 - it’s written in Cython.
 - it’s a simple mix of reading and chunking, but gets a bit more complex by supporting sparse files.
+
+  Update 2025-06-04: it's trivial now, the sparse/fmap code was moved to the other classes in the refactoring.
 
 ### borg 1.2.x and 1.4.x
 
