@@ -4,7 +4,7 @@ There were recent news about attacks on content-defined chunking (of borgbackup,
 
 - https://www.daemonology.net/blog/chunking-attacks.pdf
 - Truong, K. T., Merz, S.-P., Scarlata, M., Günther, F., and Paterson, K. G.
-Breaking and fixing content-defined chunking. Unpublished manuscript (submitted), January 2025.
+Breaking and fixing content-defined chunking. January 2025. https://eprint.iacr.org/2025/558.pdf
 
 The purpose of the chunker secret is to counteract fingerprinting attacks via the sizes of the produced chunks, so that a repo-side attacker can not easily determine which known files you have by looking at the chunk sizes in the repository.
 So, an attacker potentially being able to determine the chunker secret as described in the paper is bad news.
